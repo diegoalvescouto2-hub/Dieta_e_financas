@@ -1,7 +1,7 @@
 # Gera dieta/ e financas/ a partir do index.html. Rode "python3 gerar.py" depois de editar o index.html.
 import json, os
 base = open('index.html', encoding='utf-8').read()
-APPS = {'dieta': ('Dieta', '#33489c', ['hoje','comida','semana','mais']),
+APPS = {'dieta': ('Dieta', '#173F45', ['hoje','comida','semana','mais']),
         'financas': ('Finanças', '#6b3f1a', ['dinheiro','mais'])}
 
 def troca(s, a, b):
